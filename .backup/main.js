@@ -74823,7 +74823,7 @@ HTMLExportPlugin.pluginVersion = "0.0.0";
  */
 /*!
  * transtyping
- * Copyright (c) 2025 李程碑
+ * Copyright (c) 2024 李程碑
  * MIT Licensed
  */
 /*! ieee754. BSD-3-Clause License. Feross Aboukhadijeh <https://feross.org/opensource> */
