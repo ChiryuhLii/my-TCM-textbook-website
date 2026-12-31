@@ -4,7 +4,9 @@
 <p align="center" >
 an inter-linked textbook website for Traditional Chinese Medicine based on Obsidian at <br><a href="https://qiuxiandongshou.com" style="color: #ebaf79; font-weight: bold;"><b>https://qiuxiandongshou.com</b></a>
 
-2026.12.31：2027年计划重构项目结构，pr前请确保进度协同。
+
+**2026.12.31**：2027年计划重构项目结构，方剂学内容暂时推迟，pr前请确保进度协同。<br>
+***
 
 <blockquote>
 :warning: <strong>本项目为前端技术Demo与个人学习笔记，并非内容分发平台。本站仅作为教辅用途，无完整教材内容，无法替代原版教材的系统性和准确性。</strong> :warning:
