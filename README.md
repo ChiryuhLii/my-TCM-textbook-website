@@ -15,14 +15,14 @@ an inter-linked textbook website for Traditional Chinese Medicine based on Obsid
 
 ## 版权归属 
 
-本项目内所有**教材原文**的著作权均归属于**中国中医药出版社**，受[《中华人民共和国著作权法》](https://www.gov.cn/guoqing/2021-10/29/content_5647633.htm)保护。本人仅对网站的代码实现、界面布局(UI/UX)、交互逻辑及排版样式拥有著作权。网站首页已明确标注版权信息，坚决尊重和保护原作者与出版社的合法权益。
+本项目内所有**教材原文**的著作权均归属于**中国中医药出版社**，受[《中华人民共和国著作权法》](https://www.gov.cn/guoqing/2021-10/29/content_5647633.htm)保护。本人仅对网站的代码实现、界面布局（UI/UX）、交互逻辑及排版样式拥有著作权。网站首页已明确标注版权信息，坚决尊重和保护原作者与出版社的合法权益。
 
 ## 许可证 
 
 本项目采用 **双重许可（Dual License）** 声明：
 
-- **代码部分 (The Code)**：基于 **[MIT License](https://opensource.org/licenses/MIT)** 开源，您可以自由地使用、修改和分发本项目的**源代码**。
-- **内容部分 (The Content)**：所有教材**内容**的版权归原版权方所有，**不属于本许可证的授权范围**，使用者需自行确保遵守当地版权法规。
+- **代码部分**：基于 **[MIT License](https://opensource.org/licenses/MIT)** 开源，您可以自由地使用、修改和分发本项目的**源代码**。
+- **内容部分**：所有教材**内容**的版权归原版权方所有，**不属于本许可证的授权范围**，使用者需自行确保遵守当地版权法规。
 
 详情请参阅项目根目录的 [LICENSE](https://github.com/ChiryuhLii/my-TCM-textbook-website#MIT-1-ov-file) 文件。
 
